@@ -1,0 +1,2 @@
+# LinuxPractice
+Practicing linux fundamentals
